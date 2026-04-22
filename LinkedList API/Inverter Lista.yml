@@ -1,0 +1,15 @@
+info:
+  name: Inverter Lista
+  type: http
+  seq: 7
+
+http:
+  method: PATCH
+  url: http://localhost:3000/list/reverse
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
